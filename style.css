@@ -213,9 +213,7 @@ nav li{
     top: -90px;
     margin-top: 59;
     right: 100px;
-   
  }
-
 .con{
     position: absolute;
     bottom: -150px;
@@ -239,14 +237,11 @@ nav li{
     font-size: 40px;
     margin-bottom: 10px;
     color: rgb(1, 141, 255); 
-
 }
 .tit p{
     font-size: 20px;
     line-height: 25px;
-
 }
-
 .service{
     margin-right: 150px;
     display: flex;
@@ -338,8 +333,6 @@ nav li{
 .two a:hover{
     background-color: white;
 }
-
-
 .menu{
     text-align: center;
 }
@@ -360,11 +353,7 @@ nav li{
     margin-top: 20px;
 
 }
-
-
 .imgmenu{
-    
-
     display: flex
 ;
     justify-content: center;
@@ -440,10 +429,6 @@ nav li{
     height: 250px;
     margin-left: 50px;
 }
-
-   
-
-
 .book textarea{
     margin-left: 15px;
     width: 535px;
@@ -860,11 +845,63 @@ margin-left: 24px;
 margin-right: 24px;
 border-right-width: 2px;
 }
+ .playlist-container {  
+    max-width: 800px;  
+    margin: auto;  
+  }  
 
+  /* Style de la vidéo principale */  
+  .video-player {  
+    width: 100%;  
+    height: 450px;  
+    background-color: #000;  
+    border-radius: 8px;  
+    overflow: hidden;  
+    box-shadow: 0 0 10px rgba(0,0,0,0.7);  
+  }  
 
+  /* La liste de vidéos (playlist) */  
+  .videos {  
+    margin-top: 20px;  
+    display: flex;  
+    flex-wrap: wrap;  
+    gap: 10px;  
+  }  
 
+  /* Chaque élément vidéo (box) */  
+  .video-box {  
+    flex: 1 1 calc(33% - 10px);  
+    background-color: #333; /* couleur box sombre */  
+    border-radius: 4px;  
+    cursor: pointer;  
+    overflow: hidden;  
+    transition: background-color 0.3s;  
+  }  
 
+  /* Effet hover */  
+  .video-box:hover {  
+    background-color: #555;  
+  }  
 
+  /* Miniature de la vidéo */  
+  .thumbnail {  
+    width: 100%;  
+    display: block;  
+  }  
+
+  /* Titre de la vidéo */  
+  .title {  
+    padding: 8px;  
+    font-size: 14px;  
+    text-align: center;  
+  }  
+
+  /* Responsive : ajuster le style pour mobile */  
+  @media(max-width: 600px) {  
+    .video-box {  
+      flex: 1 1 calc(50% - 10px);  
+    }  
+  }  
 @keyframes slider{
     to{
         transform: translateX(0);
